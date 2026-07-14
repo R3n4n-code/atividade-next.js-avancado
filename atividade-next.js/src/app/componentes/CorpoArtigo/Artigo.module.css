@@ -1,0 +1,62 @@
+
+.container {
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.titulo {
+    font-size: 2rem;
+    margin: 2rem 0 1rem;
+    color: #1f2937;
+    margin-left: 1rem;
+}
+
+.infoAutor {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.fotoAutor {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #2563eb;
+}
+
+.dadosAutor {
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+}
+
+.autor {
+    font-weight: 700;
+    color: #111827;
+}
+
+.data {
+    color: #6b7280;
+    font-size: .9rem;
+}
+
+.conteudo {
+    margin-top: 2rem;
+    line-height: 1.9;
+    font-size: 1.1rem;
+    color: #374151;
+    text-align: justify;
+}
+
+.Link {
+    color: #2563eb;
+}
+
+.Link :hover{
+    color: aliceblue;
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "titulo": "Como aprender React de forma eficiente",
+    "slug": "como-aprender-react-de-forma-eficiente",
+    "autor": "João Silva",
+    "dataPublicacao": "2026-07-01",
+    "imagem": "https://placehold.co/400x300?text=React",
+    "conteudo": "React é uma das bibliotecas JavaScript mais utilizadas para o desenvolvimento de interfaces. Para aprender de forma eficiente, é importante dominar HTML, CSS e JavaScript antes de iniciar os estudos. Depois disso, pratique conceitos como componentes, props, estado e hooks por meio de pequenos projetos."
+  },
+  {
+    "id": 2,
+    "titulo": "Os benefícios do TypeScript em projetos web",
+    "slug": "os-beneficios-do-typescript-em-projetos-web",
+    "autor": "Mariana Costa",
+    "dataPublicacao": "2026-07-03",
+    "imagem": "https://placehold.co/400x300?text=React",
+    "conteudo": "O TypeScript adiciona tipagem estática ao JavaScript, ajudando a prevenir erros antes mesmo da execução do código. Além disso, melhora o autocompletar da IDE, facilita a manutenção de projetos grandes e torna o código mais organizado e legível."
+  },
+  {
+    "id": 3,
+    "titulo": "Introdução ao Next.js",
+    "slug": "introducao-ao-next-js",
+    "autor": "Carlos Mendes",
+    "dataPublicacao": "2026-07-04",
+    "imagem": "https://placehold.co/400x300?text=React",
+    "conteudo": "Next.js é um framework baseado em React que oferece recursos como renderização no servidor, geração de páginas estáticas, roteamento baseado em arquivos e otimizações de desempenho. Ele é uma excelente escolha para aplicações modernas e sites com foco em SEO."
+  },
+  {
+    "id": 4,
+    "titulo": "Dicas para escrever um bom README",
+    "slug": "dicas-para-escrever-um-bom-readme",
+    "autor": "Ana Oliveira",
+    "dataPublicacao": "2026-07-05",
+    "imagem": "https://placehold.co/400x300?text=React",
+    "conteudo": "Um bom README deve explicar claramente o objetivo do projeto, as tecnologias utilizadas, como instalar as dependências e como executar a aplicação. Também é interessante incluir imagens, exemplos de uso e instruções para contribuição."
+  },
+  {
+    "id": 5,
+    "titulo": "Entendendo o consumo de APIs com Fetch",
+    "slug": "entendendo-o-consumo-de-apis-com-fetch",
+    "autor": "Lucas Ferreira",
+    "dataPublicacao": "2026-07-06",
+    "imagem": "https://placehold.co/400x300?text=React",
+    "conteudo": "A API Fetch permite realizar requisições HTTP utilizando JavaScript. Com ela é possível buscar, criar, atualizar e remover dados de um servidor. O retorno da requisição normalmente é convertido para JSON utilizando o método response.json()."
+  },
+  {
+    "id": 6,
+    "titulo": "Boas práticas na organização de projetos React",
+    "slug": "boas-praticas-na-organizacao-de-projetos-react",
+    "autor": "Fernanda Lima",
+    "dataPublicacao": "2026-07-07",
+    "imagem": "https://placehold.co/400x300?text=React",
+    "conteudo": "Organizar um projeto React em pastas como components, pages, services, hooks e assets facilita a manutenção e escalabilidade da aplicação. Também é recomendado criar componentes reutilizáveis e manter a lógica separada da apresentação."
+  }
+]
