@@ -35,7 +35,7 @@ O sistema permite listar artigos, visualizar seus detalhes por meio de **rotas d
 ```
 # 📂 Estrutura do Projeto
 
-```
+```text
 src/
 ├── app/
 │   ├── api/
